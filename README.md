@@ -19,16 +19,9 @@ Drag a card from the list of draggable items.
 Drop it into Zone A or Zone B.
 Drag cards back to the original list whenever needed.
 Click the Reset button to restore all cards to their starting position.
-Installation
-Clone the repository:
-git clone https://github.com/Megha06suvarna/DRAGANDDROPPROJECT.git
-Open the project folder.
 
-Open index.html in your browser.
 GitHub Pages Link:
  https://megha06suvarna.github.io/drag-and-drop/
-
-
 
 What I Learned
 HTML Drag and Drop API
