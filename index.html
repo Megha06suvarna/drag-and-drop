@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drag & Drop App</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<div class="app-shell">
+
+    <header class="hero">
+        <h1>Drag & Drop App</h1>
+        <div class="hero-badge">HTML • CSS • JavaScript</div>
+    </header>
+
+    <main>
+        <section class="grid-layout">
+
+            <!-- Left Panel -->
+            <article class="panel">
+
+                <div class="panel-top">
+                    <h2>Draggable Items</h2>
+                    <button id="resetButton" class="button">Reset</button>
+                </div>
+
+                <p class="info">
+                    Drag any card back into this area to return it to the list.
+                </p>
+
+                <div class="cards drop-target" id="itemList">
+
+                    <div class="card draggable" draggable="true" data-item="1">
+                        HTML
+                    </div>
+
+                    <div class="card draggable" draggable="true" data-item="2">
+                        CSS
+                    </div>
+
+                    <div class="card draggable" draggable="true" data-item="3">
+                        JavaScript
+                    </div>
+
+                    <div class="card draggable" draggable="true" data-item="4">
+                        React
+                    </div>
+
+                    <div class="card draggable" draggable="true" data-item="5">
+                        NodeJS
+                    </div>
+
+                    <div class="card draggable" draggable="true" data-item="6">
+                        MongoDB
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- Right Panel -->
+            <article class="panel drop-panel">
+
+                <h2>Drop Zones</h2>
+
+                <div class="dropzone" data-zone="A">
+                    <h3>Zone A</h3>
+                    <div class="zone-note">Drop items here</div>
+                </div>
+
+                <div class="dropzone" data-zone="B">
+                    <h3>Zone B</h3>
+                    <div class="zone-note">Drop items here</div>
+                </div>
+
+            </article>
+
+        </section>
+    </main>
+
+</div>
+
+<script src="./js/script.js"></script>
+
+</body>
+</html>
