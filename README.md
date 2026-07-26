@@ -26,6 +26,7 @@ Open the project folder.
 
 Open index.html in your browser.
 GitHub Pages Link:
+ https://megha06suvarna.github.io/drag-and-drop/
 
 
 
