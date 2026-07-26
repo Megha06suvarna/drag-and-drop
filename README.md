@@ -25,6 +25,9 @@ git clone https://github.com/Megha06suvarna/DRAGANDDROPPROJECT.git
 Open the project folder.
 
 Open index.html in your browser.
+GitHub Pages Link:
+
+
 
 What I Learned
 HTML Drag and Drop API
